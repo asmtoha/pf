@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
-    href="https://fonts.googl---eapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:ital,wght@0,300..800;1,300..800&display=swap"
     rel="stylesheet">
   <link rel="icon" type="image/x-icon" href="./public/favicon/favicon.ico">
   <style>
@@ -55,10 +55,10 @@
   </style>
 </head>
 
-<body class="bg-[#fcfbf9] text-[#1c1917] font-sans selection:bg-zinc-900 selection:text-white relative min-h-screen antialiased bg-dot-pattern">
+<body class="bg-[#09090b] text-zinc-100 font-sans selection:bg-emerald-500 selection:text-zinc-950 relative min-h-screen antialiased bg-dot-pattern">
 
   <!-- Top Scroll Progress Bar -->
-  <div id="scroll-progress" class="fixed top-0 left-0 h-[3px] bg-zinc-900 z-50 transition-all duration-150 w-0"></div>
+  <div id="scroll-progress" class="fixed top-0 left-0 h-[3px] bg-emerald-400 z-50 transition-all duration-150 w-0"></div>
 
   <!-- Top Announcement Banner -->
   <div class="bg-gradient-to-r from-emerald-950 via-zinc-900 to-emerald-950 text-white text-xs font-medium py-2 px-4 text-center flex items-center justify-center gap-2 border-b border-emerald-800/40">
@@ -72,38 +72,38 @@
   </div>
 
   <!-- Sticky Top Navigation Bar -->
-  <nav id="navbar" class="sticky top-0 z-40 bg-[#fcfbf9]/90 backdrop-blur-md border-b border-zinc-200/70 transition-all duration-300">
+  <nav id="navbar" class="sticky top-0 z-40 bg-[#09090b]/90 backdrop-blur-md border-b border-zinc-800/80 transition-all duration-300">
     <div class="max-w-4xl mx-auto px-6 h-16 flex items-center justify-between">
       
       <!-- Brand / Name with Status Indicator -->
-      <a href="#hero" class="group flex items-center gap-3 text-sm font-bold tracking-tight text-zinc-900 hover:text-zinc-600 transition-colors">
+      <a href="#hero" class="group flex items-center gap-3 text-sm font-bold tracking-tight text-zinc-100 hover:text-zinc-300 transition-colors">
         <span class="relative flex h-2.5 w-2.5">
           <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
           <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-emerald-500"></span>
         </span>
         <span class="text-base font-semibold tracking-tight">A. S. M. Toha</span>
-        <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-50 text-emerald-800 border border-emerald-200/80">
+        <span class="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-950/80 text-emerald-300 border border-emerald-800/80">
           Available for Hire
         </span>
       </a>
 
       <!-- Desktop Navigation Menu -->
-      <div id="desktop-nav" class="hidden md:flex items-center gap-6 text-xs font-medium text-zinc-600">
-        <a href="#about" class="nav-link hover:text-zinc-900 transition-colors py-1 border-b-2 border-transparent">About</a>
-        <a href="#expertise" class="nav-link hover:text-zinc-900 transition-colors py-1 border-b-2 border-transparent">Expertise</a>
-        <a href="#projects" class="nav-link hover:text-zinc-900 transition-colors py-1 border-b-2 border-transparent">Projects</a>
-        <a href="#experience" class="nav-link hover:text-zinc-900 transition-colors py-1 border-b-2 border-transparent">Experience</a>
-        <a href="#education" class="nav-link hover:text-zinc-900 transition-colors py-1 border-b-2 border-transparent">Education</a>
-        <a href="#contact" class="nav-link hover:text-zinc-900 transition-colors py-1 border-b-2 border-transparent">Contact</a>
+      <div id="desktop-nav" class="hidden md:flex items-center gap-6 text-xs font-medium text-zinc-400">
+        <a href="#about" class="nav-link hover:text-zinc-100 transition-colors py-1 border-b-2 border-transparent">About</a>
+        <a href="#expertise" class="nav-link hover:text-zinc-100 transition-colors py-1 border-b-2 border-transparent">Expertise</a>
+        <a href="#projects" class="nav-link hover:text-zinc-100 transition-colors py-1 border-b-2 border-transparent">Projects</a>
+        <a href="#experience" class="nav-link hover:text-zinc-100 transition-colors py-1 border-b-2 border-transparent">Experience</a>
+        <a href="#education" class="nav-link hover:text-zinc-100 transition-colors py-1 border-b-2 border-transparent">Education</a>
+        <a href="#contact" class="nav-link hover:text-zinc-100 transition-colors py-1 border-b-2 border-transparent">Contact</a>
         <a href="https://drive.google.com/file/d/1fM_i8d9vWHYPh2LEKji4Ma5NuU9jJk--/view?usp=drive_link" target="_blank" rel="noopener noreferrer"
-          class="px-3.5 py-1.5 rounded-full bg-zinc-900 text-white hover:bg-zinc-800 transition-all text-[11px] font-semibold uppercase tracking-wider shadow-sm hover:shadow">
+          class="px-3.5 py-1.5 rounded-full bg-zinc-100 text-zinc-950 hover:bg-white transition-all text-[11px] font-bold uppercase tracking-wider shadow-sm hover:shadow">
           Resume ↗
         </a>
       </div>
 
       <!-- Mobile Hamburger Button -->
       <button id="mobile-menu-btn" type="button" aria-label="Toggle navigation menu"
-        class="md:hidden p-2 rounded-lg text-zinc-700 hover:text-zinc-900 hover:bg-zinc-100 transition-colors cursor-pointer">
+        class="md:hidden p-2 rounded-lg text-zinc-300 hover:text-white hover:bg-zinc-800 transition-colors cursor-pointer">
         <svg id="menu-icon-open" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
           <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
         </svg>
@@ -114,16 +114,16 @@
     </div>
 
     <!-- Mobile Navigation Drawer -->
-    <div id="mobile-menu" class="hidden md:hidden border-t border-zinc-200/80 bg-[#fcfbf9] px-6 py-4 space-y-3 text-sm font-medium text-zinc-600 shadow-lg">
-      <a href="#about" class="block py-1.5 hover:text-black transition-colors mobile-nav-link">About</a>
-      <a href="#expertise" class="block py-1.5 hover:text-black transition-colors mobile-nav-link">Expertise</a>
-      <a href="#projects" class="block py-1.5 hover:text-black transition-colors mobile-nav-link">Projects</a>
-      <a href="#experience" class="block py-1.5 hover:text-black transition-colors mobile-nav-link">Experience</a>
-      <a href="#education" class="block py-1.5 hover:text-black transition-colors mobile-nav-link">Education</a>
-      <a href="#contact" class="block py-1.5 hover:text-black transition-colors mobile-nav-link">Contact</a>
-      <div class="pt-2 border-t border-zinc-200">
+    <div id="mobile-menu" class="hidden md:hidden border-t border-zinc-800 bg-[#09090b] px-6 py-4 space-y-3 text-sm font-medium text-zinc-300 shadow-xl">
+      <a href="#about" class="block py-1.5 hover:text-white transition-colors mobile-nav-link">About</a>
+      <a href="#expertise" class="block py-1.5 hover:text-white transition-colors mobile-nav-link">Expertise</a>
+      <a href="#projects" class="block py-1.5 hover:text-white transition-colors mobile-nav-link">Projects</a>
+      <a href="#experience" class="block py-1.5 hover:text-white transition-colors mobile-nav-link">Experience</a>
+      <a href="#education" class="block py-1.5 hover:text-white transition-colors mobile-nav-link">Education</a>
+      <a href="#contact" class="block py-1.5 hover:text-white transition-colors mobile-nav-link">Contact</a>
+      <div class="pt-2 border-t border-zinc-800">
         <a href="https://drive.google.com/file/d/1fM_i8d9vWHYPh2LEKji4Ma5NuU9jJk--/view?usp=drive_link" target="_blank" rel="noopener noreferrer"
-          class="inline-block w-full text-center px-4 py-2.5 rounded-lg bg-zinc-900 text-white text-xs font-semibold uppercase tracking-wider">
+          class="inline-block w-full text-center px-4 py-2.5 rounded-lg bg-zinc-100 text-zinc-950 font-bold text-xs uppercase tracking-wider">
           View Resume ↗
         </a>
       </div>
@@ -136,28 +136,28 @@
 
       <!-- Hero Section -->
       <header id="hero" class="mb-20 scroll-mt-28">
-        <div class="p-8 rounded-2xl bg-white border border-zinc-200/80 shadow-sm relative overflow-hidden">
+        <div class="p-8 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-md relative overflow-hidden">
           
           <!-- Decorative Top Subtle Line -->
-          <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-500 via-zinc-900 to-amber-500"></div>
+          <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-emerald-500 via-emerald-400 to-amber-500"></div>
 
           <div class="flex flex-col sm:flex-row items-start sm:items-center gap-6 mb-8">
             <div class="relative group">
               <img src="./public/profile.png" alt="A. S. M. Toha"
-                class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover ring-2 ring-zinc-100 shadow-md transition-transform duration-300 group-hover:scale-[1.02]"
+                class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover ring-2 ring-zinc-700 shadow-md transition-transform duration-300 group-hover:scale-[1.02]"
                 onerror="this.src='https://ui-avatars.com/api/?name=ASM+Toha&background=18181b&color=fff'">
               <span class="absolute -bottom-1 -right-1 flex h-4 w-4">
                 <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
-                <span class="relative inline-flex rounded-full h-4 w-4 bg-emerald-500 border-2 border-white"></span>
+                <span class="relative inline-flex rounded-full h-4 w-4 bg-emerald-500 border-2 border-zinc-900"></span>
               </span>
             </div>
 
             <div class="flex-1 space-y-2">
               <div class="flex flex-wrap items-center justify-between gap-2">
-                <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-zinc-900">
+                <h1 class="text-3xl sm:text-4xl font-extrabold tracking-tight text-white">
                   A. S. M. Toha
                 </h1>
-                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-50 text-emerald-800 border border-emerald-300/80 shadow-2xs">
+                <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-bold bg-emerald-950/80 text-emerald-300 border border-emerald-800/80 shadow-2xs">
                   <span class="relative flex h-2 w-2">
                     <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-75"></span>
                     <span class="relative inline-flex rounded-full h-2 w-2 bg-emerald-500"></span>
@@ -166,84 +166,89 @@
                 </span>
               </div>
               
-              <p class="text-lg sm:text-xl text-zinc-900 font-bold tracking-tight">
-                Software Engineering Graduate
-              </p>
+              <div class="flex flex-wrap items-center gap-2 text-xs sm:text-sm text-zinc-400 font-medium">
+                <span>B.Sc. SWE</span>
+                <span class="text-zinc-600">•</span>
+                <span>Data Science Major</span>
+              </div>
               
               <!-- Flexible Tags Container with space for future additions -->
               <div class="flex flex-wrap items-center gap-1.5 py-1">
-                <span class="px-2.5 py-0.5 rounded-full bg-zinc-100 text-zinc-600 text-[11px] font-medium border border-zinc-200/70 hover:bg-zinc-200/70 transition-colors">
+                <span class="px-2.5 py-0.5 rounded-full bg-zinc-800/80 text-zinc-300 text-[11px] font-medium border border-zinc-700/60 hover:bg-zinc-700/80 transition-colors">
                   Data Analyst
                 </span>
-                <span class="px-2.5 py-0.5 rounded-full bg-zinc-100 text-zinc-600 text-[11px] font-medium border border-zinc-200/70 hover:bg-zinc-200/70 transition-colors">
+                <span class="px-2.5 py-0.5 rounded-full bg-zinc-800/80 text-zinc-300 text-[11px] font-medium border border-zinc-700/60 hover:bg-zinc-700/80 transition-colors">
                   Business Analyst
                 </span>
-                <span class="px-2.5 py-0.5 rounded-full bg-zinc-100 text-zinc-600 text-[11px] font-medium border border-zinc-200/70 hover:bg-zinc-200/70 transition-colors">
+                <span class="px-2.5 py-0.5 rounded-full bg-zinc-800/80 text-zinc-300 text-[11px] font-medium border border-zinc-700/60 hover:bg-zinc-700/80 transition-colors">
                   Sales Automation
+                </span>
+                <span class="px-2.5 py-0.5 rounded-full bg-zinc-800/80 text-zinc-300 text-[11px] font-medium border border-zinc-700/60 hover:bg-zinc-700/80 transition-colors">
+                  Data Annotation & AI
                 </span>
               </div>
               
-              <p class="text-xs text-zinc-500 font-medium flex items-center gap-1.5">
+              <p class="text-xs text-zinc-400 font-medium flex items-center gap-1.5">
                 <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
                   <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
                 </svg>
                 <span>Dhaka, Bangladesh</span>
-                <span class="text-zinc-300">•</span>
+                <span class="text-zinc-600">•</span>
                 <span>Open for Entry-Level, Internship, Remote & Onsite</span>
               </p>
             </div>
           </div>
 
           <!-- Highlight Key Stats Bar -->
-          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 py-4 border-y border-zinc-100 mb-6 text-center bg-zinc-50/50 rounded-xl px-2">
+          <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 py-4 border-y border-zinc-800/80 mb-6 text-center bg-zinc-950/60 rounded-xl px-2">
             <div>
-              <span class="block text-lg font-bold text-zinc-900 font-mono-code">1+ Year Exp.</span>
-              <span class="text-[11px] text-zinc-500 font-medium leading-tight block">Data Solutions & Due Diligence Analyst</span>
+              <span class="block text-base sm:text-lg font-bold text-zinc-100 font-mono-code">1+ Year Exp.</span>
+              <span class="text-[11px] text-zinc-400 font-medium leading-tight block">Data Solutions & Due Diligence</span>
             </div>
             <div>
-              <span class="block text-lg font-bold text-emerald-600 font-mono-code">5 ⭐</span>
-              <span class="text-[11px] text-zinc-500 font-medium">HackerRank Python</span>
+              <span class="block text-sm sm:text-base font-bold text-emerald-400 font-mono-code">Dec 2025 – Present</span>
+              <span class="text-[11px] text-zinc-400 font-medium leading-tight block">Data Annotation Analyst</span>
             </div>
             <div>
-              <span class="block text-lg font-bold text-zinc-900 font-mono-code">B.Sc. SWE</span>
-              <span class="text-[11px] text-zinc-500 font-medium">Data Science Major</span>
+              <span class="block text-base sm:text-lg font-bold text-blue-400 font-mono-code">5 Projects</span>
+              <span class="text-[11px] text-zinc-400 font-medium leading-tight block">Data Analytics</span>
             </div>
             <div>
-              <span class="block text-lg font-bold text-amber-600 font-mono-code">8+</span>
-              <span class="text-[11px] text-zinc-500 font-medium">Key Projects</span>
+              <span class="block text-base sm:text-lg font-bold text-amber-400 font-mono-code">8+</span>
+              <span class="text-[11px] text-zinc-400 font-medium leading-tight block">Key Projects</span>
             </div>
           </div>
 
           <!-- Interactive Action Chips -->
           <div class="flex flex-wrap items-center gap-2.5">
             <a href="https://github.com/asmtoha" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-200 bg-white text-xs font-semibold text-zinc-800 hover:bg-zinc-900 hover:text-white hover:border-zinc-900 transition-all shadow-2xs">
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-700 bg-zinc-800/80 text-xs font-semibold text-zinc-200 hover:bg-zinc-100 hover:text-zinc-950 hover:border-zinc-100 transition-all shadow-2xs">
               <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path fill-rule="evenodd" clip-rule="evenodd" d="M12 2C6.477 2 2 6.484 2 12.017c0 4.425 2.865 8.18 6.839 9.504.5.092.682-.217.682-.483 0-.237-.008-.868-.013-1.703-2.782.605-3.369-1.343-3.369-1.343-.454-1.158-1.11-1.466-1.11-1.466-.908-.62.069-.608.069-.608 1.003.07 1.53 1.032 1.53 1.032.892 1.53 2.341 1.088 2.91.832.092-.647.35-1.088.636-1.338-2.22-.253-4.555-1.113-4.555-4.951 0-1.093.39-1.988 1.029-2.688-.103-.253-.446-1.272.098-2.65 0 0 .84-.27 2.75 1.026A9.564 9.564 0 0112 6.844c.85.004 1.705.115 2.504.337 1.909-1.296 2.747-1.027 2.747-1.027.546 1.379.202 2.398.1 2.651.64.7 1.028 1.595 1.028 2.688 0 3.848-2.339 4.695-4.566 4.943.359.309.678.92.678 1.855 0 1.338-.012 2.419-.012 2.747 0 .268.18.58.688.482A10.019 10.019 0 0022 12.017C22 6.484 17.522 2 12 2z"/></svg>
               GitHub
             </a>
             
             <a href="https://linkedin.com/in/asmtoha" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-200 bg-white text-xs font-semibold text-zinc-800 hover:bg-[#0A66C2] hover:text-white hover:border-[#0A66C2] transition-all shadow-2xs">
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-700 bg-zinc-800/80 text-xs font-semibold text-zinc-200 hover:bg-[#0A66C2] hover:text-white hover:border-[#0A66C2] transition-all shadow-2xs">
               <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
               LinkedIn
             </a>
 
             <button id="copy-email-btn" type="button" data-email="asmtohahere@gmail.com"
-              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-200 bg-white text-xs font-semibold text-zinc-800 hover:bg-zinc-100 transition-all cursor-pointer shadow-2xs">
-              <svg class="w-3.5 h-3.5 text-zinc-500" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-700 bg-zinc-800/80 text-xs font-semibold text-zinc-200 hover:bg-zinc-700 hover:text-white transition-all cursor-pointer shadow-2xs">
+              <svg class="w-3.5 h-3.5 text-zinc-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
               <span>Email</span>
               <span class="text-[10px] text-zinc-400 font-mono-code ml-0.5">(copy)</span>
             </button>
 
             <a href="https://wa.me/+8801736314009" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-200 bg-white text-xs font-semibold text-zinc-800 hover:bg-emerald-600 hover:text-white hover:border-emerald-600 transition-all shadow-2xs">
+              class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-zinc-700 bg-zinc-800/80 text-xs font-semibold text-zinc-200 hover:bg-emerald-600 hover:text-white hover:border-emerald-600 transition-all shadow-2xs">
               <svg class="w-3.5 h-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981z"/></svg>
               WhatsApp
             </a>
 
             <a href="https://drive.google.com/file/d/1fM_i8d9vWHYPh2LEKji4Ma5NuU9jJk--/view?usp=drive_link" target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-zinc-900 text-white text-xs font-semibold hover:bg-zinc-800 transition-all shadow-2xs ml-auto">
+              class="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg bg-zinc-100 text-zinc-950 font-bold text-xs hover:bg-white transition-all shadow-2xs ml-auto">
               <span>Resume</span>
               <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
             </a>
@@ -255,21 +260,21 @@
       <!-- About / Summary -->
       <section id="about" class="mb-20 scroll-mt-28">
         <div class="flex items-center gap-3 mb-6">
-          <span class="h-px w-8 bg-zinc-300"></span>
-          <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-500">About Me</h2>
+          <span class="h-px w-8 bg-zinc-800"></span>
+          <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-400">About Me</h2>
         </div>
 
-        <div class="p-6 sm:p-8 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs space-y-4">
-          <p class="text-[1.05rem] leading-8 text-zinc-800 font-normal">
-            Software Engineering graduate with a major in Data Science and over one year of professional experience in information verification and due diligence. While my professional role focused on research and verification, I developed practical analytical skills through academic coursework and personal projects using Excel, SQL, Python, and Power BI. Detail-oriented, quick to learn, and committed to continuous improvement, with a strong work ethic and a genuine interest in building a long-term career.
+        <div class="p-6 sm:p-8 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs space-y-4">
+          <p class="text-[1.05rem] leading-8 text-zinc-300 font-normal">
+            Detail-oriented, quick to learn, and committed to continuous improvement, with a strong work ethic and a genuine interest in building a long-term career.
           </p>
-          <div class="pt-4 border-t border-zinc-100 flex flex-wrap items-center gap-6 text-xs text-zinc-500 font-medium">
+          <div class="pt-4 border-t border-zinc-800/80 flex flex-wrap items-center gap-6 text-xs text-zinc-400 font-medium">
             <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-zinc-400"></span>
+              <span class="w-2 h-2 rounded-full bg-zinc-500"></span>
               <span>Focus: Data Science & Software Engineering</span>
             </div>
             <div class="flex items-center gap-2">
-              <span class="w-2 h-2 rounded-full bg-emerald-500"></span>
+              <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
               <span>Available for Immediate Hire</span>
             </div>
           </div>
@@ -279,92 +284,129 @@
       <!-- Expertise & Technical Stack -->
       <section id="expertise" class="mb-20 scroll-mt-28">
         <div class="flex items-center gap-3 mb-6">
-          <span class="h-px w-8 bg-zinc-300"></span>
-          <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-500">Skills & Expertise</h2>
+          <span class="h-px w-8 bg-zinc-800"></span>
+          <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-400">Skills & Expertise</h2>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
-          <!-- Card 1: Analytics -->
-          <div class="p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all space-y-3 group">
+          <!-- Job-Gathered Skill Card 1: ARC Annotation -->
+          <div class="md:col-span-2 p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all space-y-3 group">
             <div class="flex items-center justify-between">
-              <h3 class="font-bold text-zinc-900 text-sm flex items-center gap-2">
-                <svg class="w-4 h-4 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+              <h3 class="font-bold text-zinc-100 text-sm flex items-center gap-2">
+                <svg class="w-4 h-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z" />
+                </svg>
+                Data Annotation & AI Skills
+              </h3>
+              <span class="text-[10px] uppercase font-mono-code px-2 py-0.5 rounded bg-emerald-950/80 text-emerald-300 font-bold border border-emerald-800/80">Job Experience — ARC Annotation</span>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Image Annotation</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">2D Annotation</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">3D Annotation</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Building Annotation</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Land-Cover Annotation</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Transportation Annotation</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Road Feature Annotation</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Traffic Feature Annotation</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Data Quality Assurance</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Data Validation</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Annotation Guidelines</span>
+            </div>
+          </div>
+
+          <!-- Job-Gathered Skill Card 2: SEBPO -->
+          <div class="md:col-span-2 p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all space-y-3 group">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-zinc-100 text-sm flex items-center gap-2">
+                <svg class="w-4 h-4 text-blue-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z" />
+                </svg>
+                Data Solutions & Due Diligence Skills
+              </h3>
+              <span class="text-[10px] uppercase font-mono-code px-2 py-0.5 rounded bg-blue-950/80 text-blue-300 font-bold border border-blue-800/80">Job Experience — SEBPO</span>
+            </div>
+            <div class="flex flex-wrap gap-2 pt-1">
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Information Verification</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Corporate Research</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Data Auditing</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Due Diligence Operations</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Enterprise Dataset Verification</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Data Accuracy Auditing</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Compliance & Benchmark Review</span>
+            </div>
+          </div>
+
+          <!-- Card 3: Analytics & Languages -->
+          <div class="p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all space-y-3 group">
+            <div class="flex items-center justify-between">
+              <h3 class="font-bold text-zinc-100 text-sm flex items-center gap-2">
+                <svg class="w-4 h-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
                 Analytics & Languages
               </h3>
-              <span class="text-[10px] uppercase font-mono-code px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 font-semibold border border-emerald-100">Core</span>
+              <span class="text-[10px] uppercase font-mono-code px-2 py-0.5 rounded bg-emerald-950/80 text-emerald-300 font-semibold border border-emerald-800/80">Core Stack</span>
             </div>
             <div class="flex flex-wrap gap-2 pt-1">
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">SQL</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">Python</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">Excel (Intermediate)</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">Power BI (Basic)</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">R (Familiar)</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">SQL</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Python</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Excel (Intermediate)</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Power BI (Basic)</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">R (Familiar)</span>
             </div>
           </div>
 
-          <!-- Card 2: Data Skills -->
-          <div class="p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all space-y-3 group">
+          <!-- Card 4: Data Skills & Workflows -->
+          <div class="p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all space-y-3 group">
             <div class="flex items-center justify-between">
-              <h3 class="font-bold text-zinc-900 text-sm flex items-center gap-2">
-                <svg class="w-4 h-4 text-amber-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg>
-                Data Skills & Workflows
+              <h3 class="font-bold text-zinc-100 text-sm flex items-center gap-2">
+                <svg class="w-4 h-4 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 7v10c0 2.21 3.582 4 8 4s8-1.79 8-4V7M4 7c0 2.21 3.582 4 8 4s8-1.79 8-4M4 7c0-2.21 3.582-4 8-4s8 1.79 8 4m0 5c0 2.21-3.582 4-8 4s-8-1.79-8-4"/></svg>
+                Data Engineering & Workflows
               </h3>
-              <span class="text-[10px] uppercase font-mono-code px-2 py-0.5 rounded bg-amber-50 text-amber-700 font-semibold border border-amber-100">Applied</span>
+              <span class="text-[10px] uppercase font-mono-code px-2 py-0.5 rounded bg-amber-950/80 text-amber-300 font-semibold border border-amber-800/80">Applied</span>
             </div>
             <div class="flex flex-wrap gap-2 pt-1">
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">Data Cleaning & EDA</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">Dashboard Development</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">Reporting & Documentation</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Data Cleaning & EDA</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Dashboard Development</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Reporting & Documentation</span>
             </div>
           </div>
 
-          <!-- Card 3: Research & Due Diligence -->
-          <div class="p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all space-y-3 group">
+          <!-- Card 5: Web Development -->
+          <div class="p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all space-y-3 group">
             <div class="flex items-center justify-between">
-              <h3 class="font-bold text-zinc-900 text-sm flex items-center gap-2">
-                <svg class="w-4 h-4 text-blue-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-                Research & Verification
-              </h3>
-              <span class="text-[10px] uppercase font-mono-code px-2 py-0.5 rounded bg-blue-50 text-blue-700 font-semibold border border-blue-100">Professional</span>
-            </div>
-            <div class="flex flex-wrap gap-2 pt-1">
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">Online & Background Research</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">Due-Diligence & Verification</span>
-            </div>
-          </div>
-
-          <!-- Card 4: Web Development -->
-          <div class="p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all space-y-3 group">
-            <div class="flex items-center justify-between">
-              <h3 class="font-bold text-zinc-900 text-sm flex items-center gap-2">
-                <svg class="w-4 h-4 text-purple-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
+              <h3 class="font-bold text-zinc-100 text-sm flex items-center gap-2">
+                <svg class="w-4 h-4 text-purple-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"/></svg>
                 Web Development
               </h3>
-              <span class="text-[10px] uppercase font-mono-code px-2 py-0.5 rounded bg-purple-50 text-purple-700 font-semibold border border-purple-100">Frontend</span>
+              <span class="text-[10px] uppercase font-mono-code px-2 py-0.5 rounded bg-purple-950/80 text-purple-300 font-semibold border border-purple-800/80">Software Eng.</span>
             </div>
             <div class="flex flex-wrap gap-2 pt-1">
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">HTML5</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">CSS3 & Tailwind</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">JavaScript (ES6+)</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">HTML5</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">CSS3 & Tailwind</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">JavaScript (ES6+)</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Git & Version Control</span>
             </div>
           </div>
 
-          <!-- Card 5: Tools, AI & Automation -->
-          <div class="md:col-span-2 p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all space-y-3 group">
+          <!-- Card 6: Tools, AI & Automation -->
+          <div class="p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all space-y-3 group">
             <div class="flex items-center justify-between">
-              <h3 class="font-bold text-zinc-900 text-sm flex items-center gap-2">
-                <svg class="w-4 h-4 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
-                Tools, Automation & AI
+              <h3 class="font-bold text-zinc-100 text-sm flex items-center gap-2">
+                <svg class="w-4 h-4 text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                Tools, AI & Automation
               </h3>
-              <span class="text-[10px] uppercase font-mono-code px-2 py-0.5 rounded bg-indigo-50 text-indigo-700 font-semibold border border-indigo-100">Productivity</span>
+              <span class="text-[10px] uppercase font-mono-code px-2 py-0.5 rounded bg-indigo-950/80 text-indigo-300 font-semibold border border-indigo-800/80">Productivity</span>
             </div>
             <div class="flex flex-wrap gap-2 pt-1">
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">Claude & Perplexity AI</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">Cursor IDE</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">n8n Workflow Automation</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">Git & GitHub</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">MS Office & Google Sheets</span>
-              <span class="px-2.5 py-1 rounded-md bg-zinc-100 text-zinc-800 text-xs font-mono-code font-medium border border-zinc-200/60">Canva</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Claude</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Perplexity AI</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Cursor</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">n8n</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Git & GitHub</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">MS Office</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Google Sheets</span>
+              <span class="px-2.5 py-1 rounded-md bg-zinc-800/80 text-zinc-200 text-xs font-mono-code font-medium border border-zinc-700/60">Canva</span>
             </div>
           </div>
         </div>
@@ -373,29 +415,29 @@
       <!-- Online Coding Journey -->
       <section id="journey" class="mb-20 scroll-mt-28">
         <div class="flex items-center gap-3 mb-6">
-          <span class="h-px w-8 bg-zinc-300"></span>
-          <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-500">Coding Profiles</h2>
+          <span class="h-px w-8 bg-zinc-800"></span>
+          <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-400">Coding Profiles</h2>
         </div>
 
         <div>
           <!-- HackerRank -->
           <a href="https://www.hackerrank.com/profile/asmtohahere" target="_blank" rel="noopener noreferrer"
-            class="group p-5 rounded-2xl border border-zinc-200/80 bg-white hover:border-zinc-900 transition-all shadow-2xs hover:shadow-md flex items-center justify-between">
+            class="group p-5 rounded-2xl border border-zinc-800 bg-zinc-900/90 hover:border-emerald-500/50 transition-all shadow-2xs hover:shadow-md flex items-center justify-between">
             <div class="flex items-center gap-3.5">
-              <div class="w-10 h-10 rounded-xl bg-emerald-50 border border-emerald-100 text-emerald-700 flex items-center justify-center font-bold text-lg font-mono-code shrink-0">
+              <div class="w-10 h-10 rounded-xl bg-emerald-950 border border-emerald-800 text-emerald-400 flex items-center justify-center font-bold text-lg font-mono-code shrink-0">
                 H
               </div>
               <div>
-                <h3 class="text-sm font-bold text-zinc-900 group-hover:text-emerald-700 transition-colors">HackerRank Profile</h3>
+                <h3 class="text-sm font-bold text-zinc-100 group-hover:text-emerald-400 transition-colors">HackerRank Profile</h3>
                 <div class="flex items-center gap-2 mt-1">
-                  <span class="flex items-center gap-1 text-[10px] font-bold text-amber-700 bg-amber-50 px-2 py-0.5 rounded border border-amber-200">
+                  <span class="flex items-center gap-1 text-[10px] font-bold text-amber-300 bg-amber-950/80 px-2 py-0.5 rounded border border-amber-800/80">
                     5 ⭐ Badge
                   </span>
-                  <span class="text-[10px] font-bold text-emerald-700 bg-emerald-50 px-2 py-0.5 rounded border border-emerald-200 uppercase tracking-tight">Python</span>
+                  <span class="text-[10px] font-bold text-emerald-300 bg-emerald-950/80 px-2 py-0.5 rounded border border-emerald-800/80 uppercase tracking-tight">Python</span>
                 </div>
               </div>
             </div>
-            <svg class="w-5 h-5 text-zinc-400 group-hover:text-zinc-900 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <svg class="w-5 h-5 text-zinc-400 group-hover:text-zinc-100 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all shrink-0" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/>
             </svg>
           </a>
@@ -406,22 +448,22 @@
       <section id="projects" class="mb-20 scroll-mt-28">
         <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6">
           <div class="flex items-center gap-3">
-            <span class="h-px w-8 bg-zinc-300"></span>
-            <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-500">Selected Projects</h2>
+            <span class="h-px w-8 bg-zinc-800"></span>
+            <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-400">Selected Projects</h2>
           </div>
 
           <!-- Project Filter Category Pills -->
           <div id="project-filters" class="flex flex-wrap items-center gap-1.5 text-xs font-medium">
-            <button data-filter="all" class="filter-btn px-3 py-1 rounded-full bg-zinc-900 text-white transition-all cursor-pointer">
+            <button data-filter="all" class="filter-btn px-3 py-1 rounded-full bg-zinc-100 text-zinc-950 font-bold border-zinc-100 transition-all cursor-pointer">
               All
             </button>
-            <button data-filter="data" class="filter-btn px-3 py-1 rounded-full bg-zinc-100 text-zinc-600 hover:bg-zinc-200 transition-all cursor-pointer">
+            <button data-filter="data" class="filter-btn px-3 py-1 rounded-full bg-zinc-900 text-zinc-400 border border-zinc-800 hover:bg-zinc-800 hover:text-zinc-200 transition-all cursor-pointer">
               Data Analytics
             </button>
-            <button data-filter="web" class="filter-btn px-3 py-1 rounded-full bg-zinc-100 text-zinc-600 hover:bg-zinc-200 transition-all cursor-pointer">
+            <button data-filter="web" class="filter-btn px-3 py-1 rounded-full bg-zinc-900 text-zinc-400 border border-zinc-800 hover:bg-zinc-800 hover:text-zinc-200 transition-all cursor-pointer">
               Web Design
             </button>
-            <button data-filter="automation" class="filter-btn px-3 py-1 rounded-full bg-zinc-100 text-zinc-600 hover:bg-zinc-200 transition-all cursor-pointer">
+            <button data-filter="automation" class="filter-btn px-3 py-1 rounded-full bg-zinc-900 text-zinc-400 border border-zinc-800 hover:bg-zinc-800 hover:text-zinc-200 transition-all cursor-pointer">
               Automation
             </button>
           </div>
@@ -431,26 +473,26 @@
         <div id="projects-grid" class="space-y-4">
           
           <!-- SQL Projects -->
-          <article data-category="data" class="project-card p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all group">
+          <article data-category="data" class="project-card p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all group">
             <div class="flex items-start justify-between gap-4 mb-2">
-              <h3 class="font-bold text-zinc-900 text-lg group-hover:text-emerald-700 transition-colors">
+              <h3 class="font-bold text-zinc-100 text-lg group-hover:text-emerald-400 transition-colors">
                 SQL - Data Analytics & Cleaning
               </h3>
-              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 shrink-0">
+              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-950/80 text-emerald-300 border border-emerald-800/80 shrink-0">
                 Data Analytics
               </span>
             </div>
-            <p class="text-sm text-zinc-600 leading-relaxed mb-4">
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
               COVID-19 Analysis – Insightful queries on global cases, deaths, and vaccinations. Nashville Housing Prep – Real-world data cleaning and transformation. Skills: SQL, CTEs, window functions, data cleaning, visualization prep.
             </p>
-            <div class="flex items-center justify-between pt-3 border-t border-zinc-100">
-              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-500">
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">SQL</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">CTEs</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Window Functions</span>
+            <div class="flex items-center justify-between pt-3 border-t border-zinc-800/80">
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-400">
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">SQL</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">CTEs</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Window Functions</span>
               </div>
               <a href="https://github.com/asmtoha/SQL-Projects" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-900 hover:text-emerald-700 transition-colors group-hover:translate-x-1 transition-transform">
+                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-200 hover:text-emerald-400 transition-colors group-hover:translate-x-1 transition-transform">
                 <span>View Repository</span>
                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </a>
@@ -458,26 +500,26 @@
           </article>
 
           <!-- Mission 2026 -->
-          <article data-category="web" class="project-card p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all group">
+          <article data-category="web" class="project-card p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all group">
             <div class="flex items-start justify-between gap-4 mb-2">
-              <h3 class="font-bold text-zinc-900 text-lg group-hover:text-purple-700 transition-colors">
+              <h3 class="font-bold text-zinc-100 text-lg group-hover:text-purple-400 transition-colors">
                 Frontend Design - Mission 2026
               </h3>
-              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-purple-50 text-purple-800 border border-purple-200 shrink-0">
+              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-purple-950/80 text-purple-300 border border-purple-800/80 shrink-0">
                 Web Design
               </span>
             </div>
-            <p class="text-sm text-zinc-600 leading-relaxed mb-4">
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
               A 2026 mission (Project Series) to improve frontend design skills through consistent practice, UI challenges, and real-world projects using modern web technologies.
             </p>
-            <div class="flex items-center justify-between pt-3 border-t border-zinc-100">
-              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-500">
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">HTML5</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Tailwind CSS</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">JavaScript</span>
+            <div class="flex items-center justify-between pt-3 border-t border-zinc-800/80">
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-400">
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">HTML5</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Tailwind CSS</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">JavaScript</span>
               </div>
               <a href="https://github.com/asmtoha/Front_End_Design_Mission_2026" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-900 hover:text-purple-700 transition-colors group-hover:translate-x-1 transition-transform">
+                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-200 hover:text-purple-400 transition-colors group-hover:translate-x-1 transition-transform">
                 <span>View Repository</span>
                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </a>
@@ -485,27 +527,27 @@
           </article>
 
           <!-- Python Projects -->
-          <article data-category="data" class="project-card p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all group">
+          <article data-category="data" class="project-card p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all group">
             <div class="flex items-start justify-between gap-4 mb-2">
-              <h3 class="font-bold text-zinc-900 text-lg group-hover:text-emerald-700 transition-colors">
+              <h3 class="font-bold text-zinc-100 text-lg group-hover:text-emerald-400 transition-colors">
                 Python Projects - Data Analytics & ML
               </h3>
-              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 shrink-0">
+              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-950/80 text-emerald-300 border border-emerald-800/80 shrink-0">
                 Data Analytics
               </span>
             </div>
-            <p class="text-sm text-zinc-600 leading-relaxed mb-4">
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
               A collection of Python projects focused on data analysis and machine learning. Topics include customer behavior, car pricing, world population trends, and house price prediction using pandas, matplotlib, and scikit-learn.
             </p>
-            <div class="flex items-center justify-between pt-3 border-t border-zinc-100">
-              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-500">
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Python</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Pandas</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Matplotlib</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Scikit-learn</span>
+            <div class="flex items-center justify-between pt-3 border-t border-zinc-800/80">
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-400">
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Python</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Pandas</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Matplotlib</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Scikit-learn</span>
               </div>
               <a href="https://github.com/asmtoha/Python-Projects" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-900 hover:text-emerald-700 transition-colors group-hover:translate-x-1 transition-transform">
+                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-200 hover:text-emerald-400 transition-colors group-hover:translate-x-1 transition-transform">
                 <span>View Repository</span>
                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </a>
@@ -513,26 +555,26 @@
           </article>
 
           <!-- Excel Projects -->
-          <article data-category="data" class="project-card p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all group">
+          <article data-category="data" class="project-card p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all group">
             <div class="flex items-start justify-between gap-4 mb-2">
-              <h3 class="font-bold text-zinc-900 text-lg group-hover:text-emerald-700 transition-colors">
+              <h3 class="font-bold text-zinc-100 text-lg group-hover:text-emerald-400 transition-colors">
                 Excel - Data Analytics & Dashboards
               </h3>
-              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 shrink-0">
+              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-950/80 text-emerald-300 border border-emerald-800/80 shrink-0">
                 Data Analytics
               </span>
             </div>
-            <p class="text-sm text-zinc-600 leading-relaxed mb-4">
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
               A collection of data analysis and cleaning projects using Excel. Covers domains like U.S. presidents, bike customer demographics, and healthcare revenue.
             </p>
-            <div class="flex items-center justify-between pt-3 border-t border-zinc-100">
-              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-500">
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">MS Excel</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Pivot Tables</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">VLOOKUP</span>
+            <div class="flex items-center justify-between pt-3 border-t border-zinc-800/80">
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-400">
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">MS Excel</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Pivot Tables</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">VLOOKUP</span>
               </div>
               <a href="https://github.com/asmtoha/Excel-Projects" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-900 hover:text-emerald-700 transition-colors group-hover:translate-x-1 transition-transform">
+                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-200 hover:text-emerald-400 transition-colors group-hover:translate-x-1 transition-transform">
                 <span>View Repository</span>
                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </a>
@@ -540,26 +582,26 @@
           </article>
 
           <!-- n8n Automation -->
-          <article data-category="automation" class="project-card p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all group">
+          <article data-category="automation" class="project-card p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all group">
             <div class="flex items-start justify-between gap-4 mb-2">
-              <h3 class="font-bold text-zinc-900 text-lg group-hover:text-blue-700 transition-colors">
+              <h3 class="font-bold text-zinc-100 text-lg group-hover:text-blue-400 transition-colors">
                 n8n Workflow Automation
               </h3>
-              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-blue-50 text-blue-800 border border-blue-200 shrink-0">
+              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-blue-950/80 text-blue-300 border border-blue-800/80 shrink-0">
                 Automation
               </span>
             </div>
-            <p class="text-sm text-zinc-600 leading-relaxed mb-4">
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
               A collection of hands-on workflows, notes, and experiments while learning n8n—covering automation basics, integrations, real project examples, and best practices.
             </p>
-            <div class="flex items-center justify-between pt-3 border-t border-zinc-100">
-              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-500">
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">n8n</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Webhooks</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">API Integration</span>
+            <div class="flex items-center justify-between pt-3 border-t border-zinc-800/80">
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-400">
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">n8n</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Webhooks</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">API Integration</span>
               </div>
               <a href="https://github.com/asmtoha/n8n_learning" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-900 hover:text-blue-700 transition-colors group-hover:translate-x-1 transition-transform">
+                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-200 hover:text-blue-400 transition-colors group-hover:translate-x-1 transition-transform">
                 <span>View Repository</span>
                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </a>
@@ -567,26 +609,26 @@
           </article>
 
           <!-- Power BI Projects -->
-          <article data-category="data" class="project-card p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all group">
+          <article data-category="data" class="project-card p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all group">
             <div class="flex items-start justify-between gap-4 mb-2">
-              <h3 class="font-bold text-zinc-900 text-lg group-hover:text-emerald-700 transition-colors">
+              <h3 class="font-bold text-zinc-100 text-lg group-hover:text-emerald-400 transition-colors">
                 Power BI - Data Visualizations
               </h3>
-              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-50 text-emerald-800 border border-emerald-200 shrink-0">
+              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-emerald-950/80 text-emerald-300 border border-emerald-800/80 shrink-0">
                 Data Analytics
               </span>
             </div>
-            <p class="text-sm text-zinc-600 leading-relaxed mb-4">
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
               Interactive dashboards and reports built with Power BI for HR metrics and salary analysis. Includes employee insights and salary breakdowns.
             </p>
-            <div class="flex items-center justify-between pt-3 border-t border-zinc-100">
-              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-500">
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Power BI</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">DAX</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">HR Analytics</span>
+            <div class="flex items-center justify-between pt-3 border-t border-zinc-800/80">
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-400">
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Power BI</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">DAX</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">HR Analytics</span>
               </div>
               <a href="https://github.com/asmtoha/PowerBI-Projects" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-900 hover:text-emerald-700 transition-colors group-hover:translate-x-1 transition-transform">
+                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-200 hover:text-emerald-400 transition-colors group-hover:translate-x-1 transition-transform">
                 <span>View Repository</span>
                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </a>
@@ -598,25 +640,25 @@
         <!-- Hidden Additional Projects -->
         <div id="more-projects" class="hidden space-y-4 mt-4">
           <!-- Cipher -->
-          <article data-category="web" class="project-card p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all group">
+          <article data-category="web" class="project-card p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all group">
             <div class="flex items-start justify-between gap-4 mb-2">
-              <h3 class="font-bold text-zinc-900 text-lg group-hover:text-indigo-700 transition-colors">
+              <h3 class="font-bold text-zinc-100 text-lg group-hover:text-indigo-400 transition-colors">
                 Cipher - Encrypt & Decrypt
               </h3>
-              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-indigo-50 text-indigo-800 border border-indigo-200 shrink-0">
+              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-indigo-950/80 text-indigo-300 border border-indigo-800/80 shrink-0">
                 Desktop App
               </span>
             </div>
-            <p class="text-sm text-zinc-600 leading-relaxed mb-4">
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
               This is a Java based application using core Java logic to encrypt text. Built for secure message encryption and decryption workflows.
             </p>
-            <div class="flex items-center justify-between pt-3 border-t border-zinc-100">
-              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-500">
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Java</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Cryptography</span>
+            <div class="flex items-center justify-between pt-3 border-t border-zinc-800/80">
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-400">
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Java</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Cryptography</span>
               </div>
               <a href="https://github.com/asmtoha/Cipher-Hide-Your-Secret" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-900 hover:text-indigo-700 transition-colors group-hover:translate-x-1 transition-transform">
+                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-200 hover:text-indigo-400 transition-colors group-hover:translate-x-1 transition-transform">
                 <span>View Repository</span>
                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </a>
@@ -624,25 +666,25 @@
           </article>
 
           <!-- Forage -->
-          <article data-category="data" class="project-card p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all group">
+          <article data-category="data" class="project-card p-6 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all group">
             <div class="flex items-start justify-between gap-4 mb-2">
-              <h3 class="font-bold text-zinc-900 text-lg group-hover:text-amber-700 transition-colors">
+              <h3 class="font-bold text-zinc-100 text-lg group-hover:text-amber-400 transition-colors">
                 Forage Professional Case Studies
               </h3>
-              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-50 text-amber-800 border border-amber-200 shrink-0">
+              <span class="text-[10px] font-mono-code font-bold uppercase tracking-wider px-2.5 py-0.5 rounded-full bg-amber-950/80 text-amber-300 border border-amber-800/80 shrink-0">
                 Case Study
               </span>
             </div>
-            <p class="text-sm text-zinc-600 leading-relaxed mb-4">
+            <p class="text-sm text-zinc-400 leading-relaxed mb-4">
               Collection of practical data analysis tasks completed during virtual internships with top global firms via Forage.
             </p>
-            <div class="flex items-center justify-between pt-3 border-t border-zinc-100">
-              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-500">
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Forage</span>
-                <span class="px-2 py-0.5 bg-zinc-100 rounded">Data Visualization</span>
+            <div class="flex items-center justify-between pt-3 border-t border-zinc-800/80">
+              <div class="flex flex-wrap gap-1.5 text-[11px] font-mono-code text-zinc-400">
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Forage</span>
+                <span class="px-2 py-0.5 bg-zinc-800/80 rounded">Data Visualization</span>
               </div>
               <a href="https://github.com/asmtoha/Forage" target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-900 hover:text-amber-700 transition-colors group-hover:translate-x-1 transition-transform">
+                class="inline-flex items-center gap-1 text-xs font-bold text-zinc-200 hover:text-amber-400 transition-colors group-hover:translate-x-1 transition-transform">
                 <span>View Repository</span>
                 <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
               </a>
@@ -652,7 +694,7 @@
 
         <div class="mt-8 flex flex-col items-center gap-3">
           <button id="see-more-btn" type="button"
-            class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-zinc-300 text-xs font-bold text-zinc-800 hover:bg-zinc-900 hover:text-white hover:border-zinc-900 transition-all cursor-pointer shadow-2xs">
+            class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full border border-zinc-700 text-xs font-bold text-zinc-200 bg-zinc-900 hover:bg-zinc-800 hover:border-zinc-600 transition-all cursor-pointer shadow-2xs">
             <span id="see-more-text">See more projects</span>
             <svg id="see-more-icon" class="w-4 h-4 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor">
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"/>
@@ -660,7 +702,7 @@
           </button>
 
           <a href="https://github.com/asmtoha" target="_blank" rel="noopener noreferrer"
-            class="inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-500 hover:text-zinc-900 transition-colors py-1">
+            class="inline-flex items-center gap-1.5 text-xs font-semibold text-zinc-400 hover:text-zinc-100 transition-colors py-1">
             <span>Full Repository List on GitHub</span>
             <svg class="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
           </a>
@@ -670,66 +712,165 @@
       <!-- Experience Section -->
       <section id="experience" class="mb-20 scroll-mt-28">
         <div class="flex items-center gap-3 mb-6">
-          <span class="h-px w-8 bg-zinc-300"></span>
-          <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-500">Professional Experience</h2>
+          <span class="h-px w-8 bg-zinc-800"></span>
+          <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-400">Professional Experience</h2>
         </div>
 
-        <div class="relative pl-6 border-l-2 border-zinc-200 space-y-8 ml-2">
+        <div class="relative pl-6 border-l-2 border-zinc-800 space-y-8 ml-2">
           
-          <!-- Experience Item 1 -->
+          <!-- Experience Item 1: ARC Annotation (Current Role) -->
           <div class="relative group">
             <!-- Timeline Marker dot -->
-            <span class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-white border-2 border-zinc-400 group-hover:border-zinc-900 group-hover:bg-zinc-900 transition-all"></span>
+            <span class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-emerald-500 border-2 border-zinc-950 ring-2 ring-emerald-500/40"></span>
 
-            <div class="p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
-                <div class="flex items-center gap-2">
-                  <h3 class="font-bold text-zinc-900 text-lg">SEBPO</h3>
-                  <a href="https://sebpo.com/" target="_blank" rel="noopener noreferrer"
-                    class="text-zinc-400 hover:text-zinc-900 transition-colors p-0.5" title="Visit SEBPO Website">
-                    <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                  </a>
-                </div>
-                <span class="text-xs font-mono-code font-semibold px-2.5 py-1 rounded bg-zinc-100 text-zinc-600 border border-zinc-200/60 self-start sm:self-auto">
-                  May 2024 — July 2025
-                </span>
-              </div>
-              <p class="text-sm font-semibold text-emerald-700 mb-2">Analyst, Data Solution and Due Diligence</p>
-              <p class="text-sm text-zinc-600 leading-relaxed">
-                Specialized in information verification, corporate research, data auditing, and due diligence operations. Maintained high accuracy standards while processing critical enterprise dataset verification tasks.
-              </p>
-            </div>
-          </div>
-
-          <!-- Experience Item 2 -->
-          <div class="relative group">
-            <!-- Timeline Marker dot -->
-            <span class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-emerald-500 border-2 border-white ring-2 ring-emerald-200"></span>
-
-            <div class="p-6 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-1 mb-2">
-                <div class="flex items-center gap-2">
-                  <h3 class="font-bold text-zinc-900 text-lg">ARC Annotation</h3>
-                  <div class="flex items-center gap-1.5">
-                    <a href="https://arcannotation.com/" target="_blank" rel="noopener noreferrer"
-                      class="text-zinc-400 hover:text-zinc-900 transition-colors p-0.5" title="Visit Website">
-                      <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
-                    </a>
-                    <a href="https://www.facebook.com/ARCAnnotation" target="_blank" rel="noopener noreferrer"
-                      class="text-zinc-400 hover:text-zinc-900 transition-colors p-0.5" title="Facebook Page">
-                      <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
-                    </a>
+            <div class="p-6 sm:p-7 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-zinc-800/80 pb-3">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <h3 class="font-bold text-zinc-100 text-lg sm:text-xl">ARC Annotation</h3>
+                    <div class="flex items-center gap-1.5">
+                      <a href="https://arcannotation.com/" target="_blank" rel="noopener noreferrer"
+                        class="text-zinc-500 hover:text-zinc-200 transition-colors p-0.5" title="Visit Website">
+                        <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                      </a>
+                      <a href="https://www.facebook.com/ARCAnnotation" target="_blank" rel="noopener noreferrer"
+                        class="text-zinc-500 hover:text-zinc-200 transition-colors p-0.5" title="Facebook Page">
+                        <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                      </a>
+                    </div>
                   </div>
+                  <p class="text-sm font-bold text-emerald-400 mt-0.5">
+                    Image Annotation Analyst / Data Annotation Analyst
+                    <span class="text-xs font-medium text-zinc-400 ml-1">(Remote)</span>
+                  </p>
                 </div>
-                <span class="text-xs font-mono-code font-semibold px-2.5 py-1 rounded bg-emerald-50 text-emerald-800 border border-emerald-200/60 self-start sm:self-auto flex items-center gap-1.5">
-                  <span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>
+                <span class="text-xs font-mono-code font-semibold px-3 py-1 rounded-full bg-emerald-950/90 text-emerald-300 border border-emerald-800/80 self-start sm:self-auto flex items-center gap-1.5 shrink-0">
+                  <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
                   Dec 2025 — Present
                 </span>
               </div>
-              <p class="text-sm font-semibold text-emerald-700 mb-2">Image Annotation Analyst | Remote (Part-time)</p>
-              <p class="text-sm text-zinc-600 leading-relaxed">
-                Performing computer vision dataset labeling, quality control, image annotation, and classification tasks for machine learning training datasets.
+
+              <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed font-normal">
+                Perform high-precision image annotation and visual data analysis for AI/ML computer vision training datasets across building, land-cover, 3D structure, and transportation projects while maintaining productivity and strict accuracy standards.
               </p>
+
+              <!-- Visually Segmented Key Domain Contributions -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                <div class="p-3.5 rounded-xl bg-zinc-950/80 border border-zinc-800/80 space-y-1">
+                  <div class="flex items-center gap-2 text-xs font-bold text-zinc-100">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400"></span>
+                    <span>Building & 3D Annotation</span>
+                  </div>
+                  <p class="text-[11px] text-zinc-400 leading-normal">
+                    Label single-level & multi-level buildings with accurate boundaries and classifications; construct 3D building annotations and perform 3D matching for CV dataset validation.
+                  </p>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-zinc-950/80 border border-zinc-800/80 space-y-1">
+                  <div class="flex items-center gap-2 text-xs font-bold text-zinc-100">
+                    <span class="w-2 h-2 rounded-full bg-blue-400"></span>
+                    <span>Land-Cover & Transportation</span>
+                  </div>
+                  <p class="text-[11px] text-zinc-400 leading-normal">
+                    Annotate land-cover features (roads, driveways, sidewalks, medians) and transportation infrastructure (traffic signals, traffic lines, lanes, centerlines).
+                  </p>
+                </div>
+              </div>
+
+              <!-- Bullet Points List -->
+              <div class="space-y-2 pt-1 text-xs text-zinc-300 leading-relaxed">
+                <div class="flex items-start gap-2">
+                  <svg class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                  <span><strong>AI/ML Dataset Quality Control:</strong> Conduct quality assurance reviews to identify, flag, and rectify incorrect, incomplete, or inconsistent annotations.</span>
+                </div>
+                <div class="flex items-start gap-2">
+                  <svg class="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                  <span><strong>Guideline Compliance & Accuracy:</strong> Adhere to detailed project annotation guidelines to ensure consistency across large-scale visual datasets.</span>
+                </div>
+              </div>
+
+              <!-- Tags / Skill Pills for this role -->
+              <div class="pt-3 border-t border-zinc-800/80 flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded bg-zinc-800/80 text-zinc-300 text-[11px] font-mono-code font-medium border border-zinc-700/60">Image Annotation</span>
+                <span class="px-2 py-0.5 rounded bg-zinc-800/80 text-zinc-300 text-[11px] font-mono-code font-medium border border-zinc-700/60">2D & 3D Building</span>
+                <span class="px-2 py-0.5 rounded bg-zinc-800/80 text-zinc-300 text-[11px] font-mono-code font-medium border border-zinc-700/60">Land-Cover</span>
+                <span class="px-2 py-0.5 rounded bg-zinc-800/80 text-zinc-300 text-[11px] font-mono-code font-medium border border-zinc-700/60">Traffic & Signals</span>
+                <span class="px-2 py-0.5 rounded bg-zinc-800/80 text-zinc-300 text-[11px] font-mono-code font-medium border border-zinc-700/60">Quality Assurance</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Experience Item 2: SEBPO -->
+          <div class="relative group">
+            <!-- Timeline Marker dot -->
+            <span class="absolute -left-[31px] top-1.5 w-3.5 h-3.5 rounded-full bg-zinc-700 border-2 border-zinc-950 group-hover:border-zinc-300 group-hover:bg-zinc-300 transition-all"></span>
+
+            <div class="p-6 sm:p-7 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all space-y-4">
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 border-b border-zinc-800/80 pb-3">
+                <div>
+                  <div class="flex items-center gap-2">
+                    <h3 class="font-bold text-zinc-100 text-lg sm:text-xl">SEBPO</h3>
+                    <a href="https://sebpo.com/" target="_blank" rel="noopener noreferrer"
+                      class="text-zinc-500 hover:text-zinc-200 transition-colors p-0.5" title="Visit SEBPO Website">
+                      <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"/></svg>
+                    </a>
+                  </div>
+                  <p class="text-sm font-bold text-blue-400 mt-0.5">
+                    Analyst, Data Solution and Due Diligence
+                  </p>
+                </div>
+                <span class="text-xs font-mono-code font-semibold px-3 py-1 rounded-full bg-zinc-800 text-zinc-300 border border-zinc-700/80 self-start sm:self-auto flex items-center gap-1.5 shrink-0">
+                  May 2024 — July 2025
+                </span>
+              </div>
+
+              <p class="text-xs sm:text-sm text-zinc-300 leading-relaxed font-normal">
+                Specialized in information verification, corporate research, data auditing, and due diligence operations. Maintained high accuracy standards while processing critical enterprise dataset verification tasks.
+              </p>
+
+              <!-- Visually Segmented Key Domain Contributions -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 pt-1">
+                <div class="p-3.5 rounded-xl bg-zinc-950/80 border border-zinc-800/80 space-y-1">
+                  <div class="flex items-center gap-2 text-xs font-bold text-zinc-100">
+                    <span class="w-2 h-2 rounded-full bg-blue-400"></span>
+                    <span>Information Verification & Research</span>
+                  </div>
+                  <p class="text-[11px] text-zinc-400 leading-normal">
+                    Executed multi-source online background research and corporate entity verification to cross-check business metadata, ownership, and profile details.
+                  </p>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-zinc-950/80 border border-zinc-800/80 space-y-1">
+                  <div class="flex items-center gap-2 text-xs font-bold text-zinc-100">
+                    <span class="w-2 h-2 rounded-full bg-indigo-400"></span>
+                    <span>Data Auditing & Compliance</span>
+                  </div>
+                  <p class="text-[11px] text-zinc-400 leading-normal">
+                    Audited enterprise datasets for data integrity, resolving discrepancies, removing invalid entries, and adhering to strict SLA compliance benchmarks.
+                  </p>
+                </div>
+              </div>
+
+              <!-- Bullet Points List -->
+              <div class="space-y-2 pt-1 text-xs text-zinc-300 leading-relaxed">
+                <div class="flex items-start gap-2">
+                  <svg class="w-4 h-4 text-blue-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                  <span><strong>Due Diligence Operations:</strong> Conducted thorough corporate profiling and verification workflows for enterprise data solution requirements.</span>
+                </div>
+                <div class="flex items-start gap-2">
+                  <svg class="w-4 h-4 text-blue-400 shrink-0 mt-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"/></svg>
+                  <span><strong>Quality Standards & Metrics:</strong> Maintained high benchmark accuracy and low error rates while executing time-sensitive dataset verification tasks.</span>
+                </div>
+              </div>
+
+              <!-- Tags / Skill Pills for this role -->
+              <div class="pt-3 border-t border-zinc-800/80 flex flex-wrap gap-1.5">
+                <span class="px-2 py-0.5 rounded bg-zinc-800/80 text-zinc-300 text-[11px] font-mono-code font-medium border border-zinc-700/60">Information Verification</span>
+                <span class="px-2 py-0.5 rounded bg-zinc-800/80 text-zinc-300 text-[11px] font-mono-code font-medium border border-zinc-700/60">Corporate Research</span>
+                <span class="px-2 py-0.5 rounded bg-zinc-800/80 text-zinc-300 text-[11px] font-mono-code font-medium border border-zinc-700/60">Data Auditing</span>
+                <span class="px-2 py-0.5 rounded bg-zinc-800/80 text-zinc-300 text-[11px] font-mono-code font-medium border border-zinc-700/60">Due Diligence</span>
+                <span class="px-2 py-0.5 rounded bg-zinc-800/80 text-zinc-300 text-[11px] font-mono-code font-medium border border-zinc-700/60">Enterprise Verification</span>
+              </div>
             </div>
           </div>
 
@@ -739,22 +880,22 @@
       <!-- Education Section -->
       <section id="education" class="mb-20 scroll-mt-28">
         <div class="flex items-center gap-3 mb-6">
-          <span class="h-px w-8 bg-zinc-300"></span>
-          <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-500">Education</h2>
+          <span class="h-px w-8 bg-zinc-800"></span>
+          <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-400">Education</h2>
         </div>
 
-        <div class="p-6 sm:p-8 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all">
+        <div class="p-6 sm:p-8 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all">
           <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
             <div>
-              <h3 class="font-bold text-zinc-900 text-lg">B.Sc. in Software Engineering</h3>
-              <p class="text-sm text-zinc-600 font-medium">Daffodil International University</p>
+              <h3 class="font-bold text-zinc-100 text-lg">B.Sc. in Software Engineering</h3>
+              <p class="text-sm text-zinc-400 font-medium">Daffodil International University</p>
             </div>
-            <span class="text-xs font-mono-code font-semibold px-2.5 py-1 rounded bg-zinc-100 text-zinc-700 border border-zinc-200/60 self-start sm:self-auto">
+            <span class="text-xs font-mono-code font-semibold px-2.5 py-1 rounded bg-zinc-800 text-zinc-300 border border-zinc-700/80 self-start sm:self-auto">
               Graduate
             </span>
           </div>
-          <p class="text-xs text-zinc-500 mt-2">
-            Major in <strong class="text-zinc-800 font-semibold">Data Science</strong>. Coursework covered Data Structures, Algorithms, Statistics, SQL Database Management, Python, Machine Learning Fundamentals, and Software Architecture.
+          <p class="text-xs text-zinc-400 mt-2">
+            Major in <strong class="text-zinc-200 font-semibold">Data Science</strong>. Coursework covered Data Structures, Algorithms, SQL Database Management, Python, Machine Learning Fundamentals, and Software Architecture.
           </p>
         </div>
       </section>
@@ -762,97 +903,97 @@
       <!-- Certifications Grid -->
       <section id="certifications" class="mb-20 scroll-mt-28">
         <div class="flex items-center gap-3 mb-6">
-          <span class="h-px w-8 bg-zinc-300"></span>
-          <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-500">Certifications & Training</h2>
+          <span class="h-px w-8 bg-zinc-800"></span>
+          <h2 class="text-xs uppercase tracking-[0.25em] font-bold text-zinc-400">Certifications & Training</h2>
         </div>
 
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           
           <!-- Cert 1 -->
-          <div class="p-5 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all flex flex-col justify-between group">
+          <div class="p-5 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all flex flex-col justify-between group">
             <div>
-              <span class="text-[10px] font-mono-code uppercase font-semibold text-zinc-400">Coursera • Georgia Tech</span>
-              <h3 class="font-bold text-zinc-900 text-sm mt-1 mb-1 group-hover:text-emerald-700 transition-colors">
+              <span class="text-[10px] font-mono-code uppercase font-semibold text-zinc-500">Coursera • Georgia Tech</span>
+              <h3 class="font-bold text-zinc-100 text-sm mt-1 mb-1 group-hover:text-emerald-400 transition-colors">
                 Speak English Professionally
               </h3>
             </div>
             <a href="https://www.coursera.org/account/accomplishments/certificate/QAXZWK79BANU" target="_blank" rel="noopener noreferrer"
-              class="mt-3 inline-flex items-center gap-1 text-xs font-mono-code text-zinc-500 hover:text-zinc-900 font-semibold">
+              class="mt-3 inline-flex items-center gap-1 text-xs font-mono-code text-zinc-400 hover:text-zinc-100 font-semibold">
               <span>View Credential</span>
               <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </a>
           </div>
 
           <!-- Cert 2 -->
-          <div class="p-5 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all flex flex-col justify-between group">
+          <div class="p-5 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all flex flex-col justify-between group">
             <div>
-              <span class="text-[10px] font-mono-code uppercase font-semibold text-zinc-400">Coursera • University of Michigan</span>
-              <h3 class="font-bold text-zinc-900 text-sm mt-1 mb-1 group-hover:text-emerald-700 transition-colors">
+              <span class="text-[10px] font-mono-code uppercase font-semibold text-zinc-500">Coursera • University of Michigan</span>
+              <h3 class="font-bold text-zinc-100 text-sm mt-1 mb-1 group-hover:text-emerald-400 transition-colors">
                 Programming for Everybody (Python)
               </h3>
             </div>
             <a href="https://www.coursera.org/account/accomplishments/certificate/5TSR9YBTUZK7" target="_blank" rel="noopener noreferrer"
-              class="mt-3 inline-flex items-center gap-1 text-xs font-mono-code text-zinc-500 hover:text-zinc-900 font-semibold">
+              class="mt-3 inline-flex items-center gap-1 text-xs font-mono-code text-zinc-400 hover:text-zinc-100 font-semibold">
               <span>View Credential</span>
               <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </a>
           </div>
 
           <!-- Cert 3 -->
-          <div class="p-5 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all flex flex-col justify-between group">
+          <div class="p-5 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all flex flex-col justify-between group">
             <div>
-              <span class="text-[10px] font-mono-code uppercase font-semibold text-zinc-400">Udemy</span>
-              <h3 class="font-bold text-zinc-900 text-sm mt-1 mb-1 group-hover:text-emerald-700 transition-colors">
+              <span class="text-[10px] font-mono-code uppercase font-semibold text-zinc-500">Udemy</span>
+              <h3 class="font-bold text-zinc-100 text-sm mt-1 mb-1 group-hover:text-emerald-400 transition-colors">
                 Java for Beginners
               </h3>
             </div>
             <a href="https://www.udemy.com/certificate/UC-139ef162-046c-4302-a688-b3eb0d0ae070/" target="_blank" rel="noopener noreferrer"
-              class="mt-3 inline-flex items-center gap-1 text-xs font-mono-code text-zinc-500 hover:text-zinc-900 font-semibold">
+              class="mt-3 inline-flex items-center gap-1 text-xs font-mono-code text-zinc-400 hover:text-zinc-100 font-semibold">
               <span>View Credential</span>
               <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </a>
           </div>
 
           <!-- Cert 4 -->
-          <div class="p-5 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all flex flex-col justify-between group">
+          <div class="p-5 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all flex flex-col justify-between group">
             <div>
-              <span class="text-[10px] font-mono-code uppercase font-semibold text-zinc-400">Forage • Tata Group</span>
-              <h3 class="font-bold text-zinc-900 text-sm mt-1 mb-1 group-hover:text-emerald-700 transition-colors">
+              <span class="text-[10px] font-mono-code uppercase font-semibold text-zinc-500">Forage • Tata Group</span>
+              <h3 class="font-bold text-zinc-100 text-sm mt-1 mb-1 group-hover:text-emerald-400 transition-colors">
                 Data Visualisation: Empowerment
               </h3>
             </div>
             <a href="https://forage-uploads-prod.s3.amazonaws.com/completion-certificates/Tata/MyXvBcppsW2FkNYCX_Tata%20Group_oYptwjZPu5ykhuN96_1714976171161_completion_certificate.pdf" target="_blank" rel="noopener noreferrer"
-              class="mt-3 inline-flex items-center gap-1 text-xs font-mono-code text-zinc-500 hover:text-zinc-900 font-semibold">
+              class="mt-3 inline-flex items-center gap-1 text-xs font-mono-code text-zinc-400 hover:text-zinc-100 font-semibold">
               <span>View Certificate</span>
               <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </a>
           </div>
 
           <!-- Cert 5 -->
-          <div class="p-5 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all flex flex-col justify-between group">
+          <div class="p-5 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all flex flex-col justify-between group">
             <div>
-              <span class="text-[10px] font-mono-code uppercase font-semibold text-zinc-400">Coursera • Johns Hopkins</span>
-              <h3 class="font-bold text-zinc-900 text-sm mt-1 mb-1 group-hover:text-emerald-700 transition-colors">
+              <span class="text-[10px] font-mono-code uppercase font-semibold text-zinc-500">Coursera • Johns Hopkins</span>
+              <h3 class="font-bold text-zinc-100 text-sm mt-1 mb-1 group-hover:text-emerald-400 transition-colors">
                 The Data Scientist’s Toolbox
               </h3>
             </div>
             <a href="https://www.coursera.org/account/accomplishments/certificate/HFYZ2WQ2L5P9" target="_blank" rel="noopener noreferrer"
-              class="mt-3 inline-flex items-center gap-1 text-xs font-mono-code text-zinc-500 hover:text-zinc-900 font-semibold">
+              class="mt-3 inline-flex items-center gap-1 text-xs font-mono-code text-zinc-400 hover:text-zinc-100 font-semibold">
               <span>View Credential</span>
               <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </a>
           </div>
 
           <!-- Cert 6 -->
-          <div class="p-5 rounded-2xl bg-white border border-zinc-200/80 shadow-2xs hover:border-zinc-300 transition-all flex flex-col justify-between group">
+          <div class="p-5 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-2xs hover:border-zinc-700 transition-all flex flex-col justify-between group">
             <div>
-              <span class="text-[10px] font-mono-code uppercase font-semibold text-zinc-400">Coursera • University of Michigan</span>
-              <h3 class="font-bold text-zinc-900 text-sm mt-1 mb-1 group-hover:text-emerald-700 transition-colors">
+              <span class="text-[10px] font-mono-code uppercase font-semibold text-zinc-500">Coursera • University of Michigan</span>
+              <h3 class="font-bold text-zinc-100 text-sm mt-1 mb-1 group-hover:text-emerald-400 transition-colors">
                 Python Data Structures
               </h3>
             </div>
             <a href="https://www.coursera.org/account/accomplishments/certificate/CFRHJK3EHTTV" target="_blank" rel="noopener noreferrer"
-              class="mt-3 inline-flex items-center gap-1 text-xs font-mono-code text-zinc-500 hover:text-zinc-900 font-semibold">
+              class="mt-3 inline-flex items-center gap-1 text-xs font-mono-code text-zinc-400 hover:text-zinc-100 font-semibold">
               <span>View Credential</span>
               <svg class="w-3 h-3" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
             </a>
@@ -862,13 +1003,13 @@
       </section>
 
       <!-- Contact Form -->
-      <section id="contact" class="pt-16 border-t border-zinc-200 scroll-mt-28">
-        <div class="p-8 rounded-2xl bg-white border border-zinc-200/80 shadow-sm space-y-6">
+      <section id="contact" class="pt-16 border-t border-zinc-800/80 scroll-mt-28">
+        <div class="p-8 rounded-2xl bg-zinc-900/90 border border-zinc-800/80 shadow-sm space-y-6">
           <div>
-            <span class="text-xs font-mono-code uppercase tracking-wider font-bold text-emerald-700">Get In Touch</span>
-            <h2 class="text-2xl font-bold tracking-tight text-zinc-900 mt-1">Let's work together</h2>
-            <p class="text-xs text-zinc-500 mt-1">
-              Have an open role, project inquiry, or question? Send a message directly or email <a href="mailto:asmtohahere@gmail.com" class="underline font-semibold text-zinc-800">asmtohahere@gmail.com</a>
+            <span class="text-xs font-mono-code uppercase tracking-wider font-bold text-emerald-400">Get In Touch</span>
+            <h2 class="text-2xl font-bold tracking-tight text-zinc-100 mt-1">Let's work together</h2>
+            <p class="text-xs text-zinc-400 mt-1">
+              Have an open role, project inquiry, or question? Send a message directly or email <a href="mailto:asmtohahere@gmail.com" class="underline font-semibold text-zinc-200 hover:text-emerald-400 transition-colors">asmtohahere@gmail.com</a>
             </p>
           </div>
 
@@ -878,28 +1019,28 @@
             
             <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div class="space-y-1.5">
-                <label for="name" class="text-xs font-bold uppercase tracking-wider text-zinc-500">Your Name</label>
+                <label for="name" class="text-xs font-bold uppercase tracking-wider text-zinc-400">Your Name</label>
                 <input type="text" id="name" name="name" required
-                  class="w-full bg-zinc-50/80 border border-zinc-200 px-4 py-2.5 text-sm rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-zinc-900 focus:border-transparent transition-all"
+                  class="w-full bg-zinc-950/80 border border-zinc-800 text-zinc-100 placeholder-zinc-500 px-4 py-2.5 text-sm rounded-xl focus:bg-zinc-900 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 focus:border-emerald-500/80 transition-all"
                   placeholder="John Doe">
               </div>
               <div class="space-y-1.5">
-                <label for="email" class="text-xs font-bold uppercase tracking-wider text-zinc-500">Your Email</label>
+                <label for="email" class="text-xs font-bold uppercase tracking-wider text-zinc-400">Your Email</label>
                 <input type="email" id="email" name="email" required
-                  class="w-full bg-zinc-50/80 border border-zinc-200 px-4 py-2.5 text-sm rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-zinc-900 focus:border-transparent transition-all"
+                  class="w-full bg-zinc-950/80 border border-zinc-800 text-zinc-100 placeholder-zinc-500 px-4 py-2.5 text-sm rounded-xl focus:bg-zinc-900 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 focus:border-emerald-500/80 transition-all"
                   placeholder="john@example.com">
               </div>
             </div>
 
             <div class="space-y-1.5">
-              <label for="message" class="text-xs font-bold uppercase tracking-wider text-zinc-500">Your Message</label>
+              <label for="message" class="text-xs font-bold uppercase tracking-wider text-zinc-400">Your Message</label>
               <textarea id="message" name="message" rows="4" required
-                class="w-full bg-zinc-50/80 border border-zinc-200 px-4 py-2.5 text-sm rounded-xl focus:bg-white focus:outline-none focus:ring-2 focus:ring-zinc-900 focus:border-transparent transition-all"
+                class="w-full bg-zinc-950/80 border border-zinc-800 text-zinc-100 placeholder-zinc-500 px-4 py-2.5 text-sm rounded-xl focus:bg-zinc-900 focus:outline-none focus:ring-2 focus:ring-emerald-500/50 focus:border-emerald-500/80 transition-all"
                 placeholder="Hi A S M Toha, I'd like to discuss..."></textarea>
             </div>
 
             <button type="submit" id="contact-submit-btn"
-              class="w-full bg-zinc-900 text-white font-bold py-3 rounded-xl hover:bg-zinc-800 active:scale-[0.99] transition-all text-xs uppercase tracking-wider cursor-pointer shadow-sm">
+              class="w-full bg-zinc-100 text-zinc-950 font-bold py-3 rounded-xl hover:bg-zinc-200 active:scale-[0.99] transition-all text-xs uppercase tracking-wider cursor-pointer shadow-sm">
               Send Message
             </button>
 
@@ -909,12 +1050,13 @@
       </section>
 
       <!-- Footer -->
-      <footer class="mt-24 pt-8 border-t border-zinc-200 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-zinc-400 font-medium">
+      <footer class="mt-24 pt-8 border-t border-zinc-800/80 flex flex-col sm:flex-row justify-between items-center gap-4 text-[11px] text-zinc-400 font-medium">
         <div class="flex items-center gap-2">
-           <span>All rights reserved</span>
           <span>&copy; 2026 A S M Toha</span>
+          <span>•</span>
+          <span>All Right Reserved</span>
         </div>
-        <div class="flex items-center gap-4 font-serif-accent italic text-zinc-500 text-sm">
+        <div class="flex items-center gap-4 font-serif-accent italic text-zinc-400 text-sm">
           "Alhamdulillah"
         </div>
       </footer>
@@ -924,7 +1066,7 @@
 
   <!-- Back to Top Button -->
   <button id="back-to-top" type="button" aria-label="Back to top"
-    class="fixed bottom-6 right-6 p-3 rounded-full bg-zinc-900 text-white shadow-lg opacity-0 pointer-events-none transition-all duration-300 hover:scale-110 cursor-pointer z-30">
+    class="fixed bottom-6 right-6 p-3 rounded-full bg-zinc-800 text-zinc-100 border border-zinc-700 shadow-xl opacity-0 pointer-events-none transition-all duration-300 hover:scale-110 hover:bg-zinc-700 cursor-pointer z-30">
     <svg class="w-4 h-4" fill="none" viewBox="0 0 24 24" stroke="currentColor">
       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M5 15l7-7 7 7"/>
     </svg>
@@ -945,7 +1087,7 @@
           if (!container) return;
 
           var toast = document.createElement('div');
-          toast.className = 'px-4 py-2.5 rounded-full bg-zinc-900 text-white text-xs font-semibold shadow-xl border border-zinc-700 animate-slide-up flex items-center gap-2';
+          toast.className = 'px-4 py-2.5 rounded-full bg-zinc-900 text-zinc-100 text-xs font-semibold shadow-2xl border border-zinc-700 animate-slide-up flex items-center gap-2';
           toast.innerHTML = '<svg class="w-4 h-4 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" /></svg><span>' + message + '</span>';
 
           container.appendChild(toast);
@@ -1043,12 +1185,12 @@
             var targetFilter = btn.getAttribute('data-filter') || 'all';
 
             filterBtns.forEach(function(b) {
-              b.classList.remove('bg-zinc-900', 'text-white');
-              b.classList.add('bg-zinc-100', 'text-zinc-600', 'hover:bg-zinc-200');
+              b.classList.remove('bg-zinc-100', 'text-zinc-950', 'font-bold');
+              b.classList.add('bg-zinc-900', 'text-zinc-400', 'border', 'border-zinc-800', 'hover:bg-zinc-800', 'hover:text-zinc-200');
             });
 
-            btn.classList.remove('bg-zinc-100', 'text-zinc-600', 'hover:bg-zinc-200');
-            btn.classList.add('bg-zinc-900', 'text-white');
+            btn.classList.remove('bg-zinc-900', 'text-zinc-400', 'border', 'border-zinc-800', 'hover:bg-zinc-800', 'hover:text-zinc-200');
+            btn.classList.add('bg-zinc-100', 'text-zinc-950', 'font-bold');
 
             projectCards.forEach(function(card) {
               var category = card.getAttribute('data-category');
@@ -1102,11 +1244,11 @@
                   var href = link.getAttribute('href');
                   if (href) href = href.replace('#', '');
                   if (href === id) {
-                    link.classList.add('text-zinc-900', 'border-zinc-900', 'font-bold');
-                    link.classList.remove('text-zinc-600', 'border-transparent');
+                    link.classList.add('text-zinc-100', 'border-zinc-100', 'font-bold');
+                    link.classList.remove('text-zinc-400', 'border-transparent');
                   } else {
-                    link.classList.remove('text-zinc-900', 'border-zinc-900', 'font-bold');
-                    link.classList.add('text-zinc-600', 'border-transparent');
+                    link.classList.remove('text-zinc-100', 'border-zinc-100', 'font-bold');
+                    link.classList.add('text-zinc-400', 'border-transparent');
                   }
                 });
               }
@@ -1131,7 +1273,7 @@
               submitBtn.textContent = 'Sending message...';
             }
 
-            formStatus.className = 'text-xs text-center p-3 rounded-xl font-medium bg-zinc-100 text-zinc-600';
+            formStatus.className = 'text-xs text-center p-3 rounded-xl font-medium bg-zinc-900 text-zinc-300 border border-zinc-800';
             formStatus.textContent = 'Submitting your message...';
 
             try {
@@ -1151,7 +1293,7 @@
               var result = await response.json();
 
               if (result.success) {
-                formStatus.className = 'text-xs text-center p-3 rounded-xl border font-semibold bg-emerald-50 text-emerald-800 border-emerald-200';
+                formStatus.className = 'text-xs text-center p-3 rounded-xl border font-semibold bg-emerald-950/80 text-emerald-300 border-emerald-800/80';
                 formStatus.textContent = 'Thank you! Your message has been sent successfully.';
                 contactForm.reset();
                 showToast('Message sent successfully!');
@@ -1163,7 +1305,7 @@
                 throw new Error(result.message || 'Form submission failed.');
               }
             } catch (error) {
-              formStatus.className = 'text-xs text-center p-3 rounded-xl border font-semibold bg-red-50 text-red-800 border-red-200';
+              formStatus.className = 'text-xs text-center p-3 rounded-xl border font-semibold bg-red-950/80 text-red-300 border-red-800/80';
               formStatus.textContent = error.message || 'Something went wrong. Please try again.';
             } finally {
               if (submitBtn) {

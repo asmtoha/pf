@@ -14,9 +14,9 @@
   font-family: 'JetBrains Mono', monospace;
 }
 
-/* Background subtle dot pattern */
+/* Background subtle dot pattern for dark theme */
 .bg-dot-pattern {
-  background-image: radial-gradient(#e5e7eb 1px, transparent 1px);
+  background-image: radial-gradient(#27272a 1px, transparent 1px);
   background-size: 20px 20px;
 }
 
@@ -25,14 +25,14 @@
   width: 6px;
 }
 ::-webkit-scrollbar-track {
-  background: #fafaf9;
+  background: #09090b;
 }
 ::-webkit-scrollbar-thumb {
-  background: #d4d4d8;
+  background: #27272a;
   border-radius: 9999px;
 }
 ::-webkit-scrollbar-thumb:hover {
-  background: #a1a1aa;
+  background: #3f3f46;
 }
 
 /* Toast animation */
